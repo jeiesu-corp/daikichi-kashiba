@@ -1053,26 +1053,26 @@ html.cp-locked,html.cp-locked body{overflow:hidden;}
 }
 </style>
 <div class="cp-modal" id="cpModal" role="dialog" aria-modal="true" aria-labelledby="cpFull">
-  <div class="cp-card" style="--cp-accent:#f0a04b;--cp-soft:#ffd9a8;--cp-glow:rgba(240,160,75,.34)">
+  <div class="cp-card" style="--cp-accent:#ffb08a;--cp-soft:#ffe1d2;--cp-glow:rgba(255,155,120,.30)">
     <button type="button" class="cp-close" id="cpClose" aria-label="ポップアップを閉じる">×</button>
     <div class="cp-main">
       <div class="cp-deco" aria-hidden="true">
-        <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false" style="right:-26px;bottom:-30px;width:112px;height:112px;opacity:.20;transform:rotate(14deg)"><path d="M50 4 61.2 36.6 93.7 37.8 68.1 57.9 77.1 89.2 50 71 22.9 89.2 31.9 57.9 6.3 37.8 38.8 36.6Z"/><path d="M50 71V98" stroke="currentColor" stroke-width="4" fill="none"/></svg>
-        <svg viewBox="0 0 100 100" fill="currentColor" aria-hidden="true" focusable="false" style="left:-24px;top:-26px;width:76px;height:76px;opacity:.15;transform:rotate(-18deg)"><path d="M50 4 61.2 36.6 93.7 37.8 68.1 57.9 77.1 89.2 50 71 22.9 89.2 31.9 57.9 6.3 37.8 38.8 36.6Z"/><path d="M50 71V98" stroke="currentColor" stroke-width="4" fill="none"/></svg>
+        <svg viewBox="0 0 100 100" stroke="currentColor" fill="none" aria-hidden="true" focusable="false" style="right:-26px;bottom:-30px;width:112px;height:112px;opacity:.20;transform:rotate(14deg)" stroke-width="3.5" stroke-linecap="round"><line x1="50" y1="4" x2="50" y2="96"/><line x1="10" y1="27" x2="90" y2="73"/><line x1="90" y1="27" x2="10" y2="73"/><path d="M50 18 41 9M50 18 59 9M50 82 41 91M50 82 59 91"/><path d="M24 36 20 24M24 36 12 40M76 64 80 76M76 64 88 60"/><path d="M76 36 80 24M76 36 88 40M24 64 20 76M24 64 12 60"/></svg>
+        <svg viewBox="0 0 100 100" stroke="currentColor" fill="none" aria-hidden="true" focusable="false" style="left:-24px;top:-26px;width:76px;height:76px;opacity:.15;transform:rotate(-18deg)" stroke-width="3.5" stroke-linecap="round"><line x1="50" y1="4" x2="50" y2="96"/><line x1="10" y1="27" x2="90" y2="73"/><line x1="90" y1="27" x2="10" y2="73"/><path d="M50 18 41 9M50 18 59 9M50 82 41 91M50 82 59 91"/><path d="M24 36 20 24M24 36 12 40M76 64 80 76M76 64 88 60"/><path d="M76 36 80 24M76 36 88 40M24 64 20 76M24 64 12 60"/></svg>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="top:21%;left:83%;width:18px;height:18px;opacity:.55"><path d="M12 0 14.3 9.7 24 12 14.3 14.3 12 24 9.7 14.3 0 12 9.7 9.7Z"/></svg>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="top:78%;left:8%;width:12px;height:12px;opacity:.4"><path d="M12 0 14.3 9.7 24 12 14.3 14.3 12 24 9.7 14.3 0 12 9.7 9.7Z"/></svg>
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false" style="top:93%;left:86%;width:10px;height:10px;opacity:.3"><path d="M12 0 14.3 9.7 24 12 14.3 14.3 12 24 9.7 14.3 0 12 9.7 9.7Z"/></svg>
       </div>
       <div class="cp-inner">
-        <span class="cp-sr" id="cpFull">秋の特別感謝祭。買取金額30%UP、11月30日まで。</span>
+        <span class="cp-sr" id="cpFull">歳末・冬の特別感謝祭。買取金額30%UP、12月31日まで。</span>
         <p class="cp-store">香芝畑店限定！</p>
-        <p class="cp-lead">秋の</p>
+        <p class="cp-lead">歳末・冬の</p>
         <h2 class="cp-title">特別感謝祭</h2>
         <div class="cp-rate">
           <span class="cp-rate-label">買取金額</span>
           <p class="cp-rate-num"><span class="n">30</span><span class="u">%UP</span></p>
         </div>
-        <p class="cp-due"><b>11月30日</b>まで</p>
+        <p class="cp-due"><b>12月31日</b>まで</p>
       </div>
     </div>
     <ul class="cp-notes">
@@ -1091,8 +1091,8 @@ html.cp-locked,html.cp-locked body{overflow:hidden;}
 (function(){
   var modal = document.getElementById('cpModal');
   if(!modal) return;
-  var DEADLINE = '2026-11-30T23:59:59+09:00';
-  var KEY = 'cp202611_closed';
+  var DEADLINE = '2026-12-31T23:59:59+09:00';
+  var KEY = 'cp202612_closed';
   var params = new URLSearchParams(window.location.search);
   var force = params.get('campaign') === '1';
   function todayKey(){
